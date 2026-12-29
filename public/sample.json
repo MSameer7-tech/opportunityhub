@@ -1,0 +1,252 @@
+[
+  {
+    "id": "OPP-0001",
+    "slug": "frontend-developer-intern-1",
+    "title": "Frontend Developer Intern",
+    "company": {
+      "name": "Orbitlane",
+      "id": "COMP-001",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Bengaluru",
+    "city": "Bengaluru",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 25000,
+      "max": 35000,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "3 months",
+    "skills": [
+      "React",
+      "TypeScript",
+      "CSS"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at Orbitlane to build accessible checkout screens. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use React to build accessible checkout screens.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, TypeScript, CSS.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Bengaluru"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-01",
+    "published_at": "2026-12-29T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": true
+  },
+  {
+    "id": "OPP-0002",
+    "slug": "product-designer-intern-2",
+    "title": "Product Designer Intern",
+    "company": {
+      "name": "FormaNest",
+      "id": "COMP-002",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Remote",
+    "city": null,
+    "country": "Worldwide",
+    "work_mode": "remote",
+    "experience_level": "student",
+    "salary": {
+      "min": 1900,
+      "max": 2660,
+      "currency": "USD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "6 months",
+    "skills": [
+      "Figma",
+      "Prototyping",
+      "User Research"
+    ],
+    "category": "UI/UX",
+    "description": "Join the UI/UX team at FormaNest to test mobile onboarding flows. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Figma to test mobile onboarding flows.",
+      "Review results with the UI/UX lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Figma, Prototyping, User Research.",
+      "Bring a sample of your work in UI/UX."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Remote availability within Worldwide"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-18",
+    "published_at": "2026-12-29T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0003",
+    "slug": "data-analyst-intern-3",
+    "title": "Data Analyst Intern",
+    "company": {
+      "name": "Stackmint",
+      "id": "COMP-003",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 23600,
+      "max": 33040,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "2 months",
+    "skills": [
+      "SQL",
+      "Python",
+      "Tableau"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at Stackmint to model customer retention by cohort. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use SQL to model customer retention by cohort.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SQL, Python, Tableau.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Mumbai"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-07",
+    "published_at": "2026-12-28T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0004",
+    "slug": "backend-engineer-intern-4",
+    "title": "Backend Engineer Intern",
+    "company": {
+      "name": "QuillPeak",
+      "id": "COMP-004",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "London",
+    "city": "London",
+    "country": "United Kingdom",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 1400,
+      "max": 1960,
+      "currency": "GBP",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "4 months",
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at QuillPeak to implement inventory synchronization. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to implement inventory synchronization.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PostgreSQL, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in London"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-24",
+    "published_at": "2026-12-28T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0005",
+    "slug": "growth-marketer-intern-5",
+    "title": "Growth Marketer Intern",
+    "company": {
+      "name": "LumoGrid",
+      "id": "COMP-005",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 1800,
+      "max": 2520,
+      "currency": "EUR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "3 months",
+    "skills": [
+      "SEO",
+      "Analytics",
+      "Copywriting"
+    ],
+    "category": "Marketing",
+    "description": "Join the Marketing team at LumoGrid to compare campaign conversion rates. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use SEO to compare campaign conversion rates.",
+      "Review results with the Marketing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SEO, Analytics, Copywriting.",
+      "Bring a sample of your work in Marketing."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Berlin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-10",
+    "published_at": "2026-12-27T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  }
+]

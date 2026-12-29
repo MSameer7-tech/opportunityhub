@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "OPP-0001",
+    "slug": "frontend-developer-intern-1",
+    "title": "Frontend Developer Intern",
+    "company": {
+      "name": "Orbitlane",
+      "id": "COMP-001",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Bengaluru",
+    "city": "Bengaluru",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 25000,
+      "max": 35000,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "3 months",
+    "skills": [
+      "React",
+      "TypeScript",
+      "CSS"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at Orbitlane to build accessible checkout screens. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use React to build accessible checkout screens.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, TypeScript, CSS.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Bengaluru"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-01",
+    "published_at": "2026-12-29T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": true
+  },
+  {
+    "id": "OPP-0002",
+    "slug": "product-designer-intern-2",
+    "title": "Product Designer Intern",
+    "company": {
+      "name": "FormaNest",
+      "id": "COMP-002",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Remote",
+    "city": null,
+    "country": "Worldwide",
+    "work_mode": "remote",
+    "experience_level": "student",
+    "salary": {
+      "min": 1900,
+      "max": 2660,
+      "currency": "USD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "6 months",
+    "skills": [
+      "Figma",
+      "Prototyping",
+      "User Research"
+    ],
+    "category": "UI/UX",
+    "description": "Join the UI/UX team at FormaNest to test mobile onboarding flows. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Figma to test mobile onboarding flows.",
+      "Review results with the UI/UX lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Figma, Prototyping, User Research.",
+      "Bring a sample of your work in UI/UX."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Remote availability within Worldwide"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-18",
+    "published_at": "2026-12-29T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0003",
+    "slug": "data-analyst-intern-3",
+    "title": "Data Analyst Intern",
+    "company": {
+      "name": "Stackmint",
+      "id": "COMP-003",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 23600,
+      "max": 33040,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "2 months",
+    "skills": [
+      "SQL",
+      "Python",
+      "Tableau"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at Stackmint to model customer retention by cohort. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use SQL to model customer retention by cohort.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SQL, Python, Tableau.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Mumbai"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-07",
+    "published_at": "2026-12-28T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0004",
+    "slug": "backend-engineer-intern-4",
+    "title": "Backend Engineer Intern",
+    "company": {
+      "name": "QuillPeak",
+      "id": "COMP-004",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "London",
+    "city": "London",
+    "country": "United Kingdom",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 1400,
+      "max": 1960,
+      "currency": "GBP",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "4 months",
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at QuillPeak to implement inventory synchronization. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to implement inventory synchronization.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PostgreSQL, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in London"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-24",
+    "published_at": "2026-12-28T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0005",
+    "slug": "growth-marketer-intern-5",
+    "title": "Growth Marketer Intern",
+    "company": {
+      "name": "LumoGrid",
+      "id": "COMP-005",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 1800,
+      "max": 2520,
+      "currency": "EUR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "3 months",
+    "skills": [
+      "SEO",
+      "Analytics",
+      "Copywriting"
+    ],
+    "category": "Marketing",
+    "description": "Join the Marketing team at LumoGrid to compare campaign conversion rates. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use SEO to compare campaign conversion rates.",
+      "Review results with the Marketing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SEO, Analytics, Copywriting.",
+      "Bring a sample of your work in Marketing."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Berlin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-10",
+    "published_at": "2026-12-27T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0006",
+    "slug": "ml-engineer-intern-6",
+    "title": "ML Engineer Intern",
+    "company": {
+      "name": "EmberDock",
+      "id": "COMP-006",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 2600,
+      "max": 3640,
+      "currency": "CAD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "6 months",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Pandas"
+    ],
+    "category": "Machine Learning",
+    "description": "Join the Machine Learning team at EmberDock to evaluate recommendation models. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to evaluate recommendation models.",
+      "Review results with the Machine Learning lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PyTorch, Pandas.",
+      "Bring a sample of your work in Machine Learning."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Toronto"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-27",
+    "published_at": "2026-12-27T13:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0007",
+    "slug": "financial-analyst-intern-7",
+    "title": "Financial Analyst Intern",
+    "company": {
+      "name": "Pixelgrove",
+      "id": "COMP-007",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 2600,
+      "max": 3640,
+      "currency": "SGD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "2 months",
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Accounting"
+    ],
+    "category": "Finance",
+    "description": "Join the Finance team at Pixelgrove to prepare quarterly cash flow forecasts. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Excel to prepare quarterly cash flow forecasts.",
+      "Review results with the Finance lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Excel, Forecasting, Accounting.",
+      "Bring a sample of your work in Finance."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Singapore"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-14",
+    "published_at": "2026-12-27T04:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0008",
+    "slug": "security-analyst-intern-8",
+    "title": "Security Analyst Intern",
+    "company": {
+      "name": "VelaNorth",
+      "id": "COMP-008",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 0,
+      "max": 0,
+      "currency": "AUD",
+      "period": "month"
+    },
+    "is_paid": false,
+    "duration": "4 months",
+    "skills": [
+      "Linux",
+      "Networking",
+      "SIEM"
+    ],
+    "category": "Cybersecurity",
+    "description": "Join the Cybersecurity team at VelaNorth to triage identity alerts. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Linux to triage identity alerts.",
+      "Review results with the Cybersecurity lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Linux, Networking, SIEM.",
+      "Bring a sample of your work in Cybersecurity."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Sydney"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-03",
+    "published_at": "2026-12-26T19:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0009",
+    "slug": "cloud-engineer-intern-9",
+    "title": "Cloud Engineer Intern",
+    "company": {
+      "name": "CobaltFin",
+      "id": "COMP-009",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Austin",
+    "city": "Austin",
+    "country": "United States",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 2200,
+      "max": 3080,
+      "currency": "USD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "3 months",
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Linux"
+    ],
+    "category": "Cloud Computing",
+    "description": "Join the Cloud Computing team at CobaltFin to automate deployment environments. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use AWS to automate deployment environments.",
+      "Review results with the Cloud Computing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with AWS, Terraform, Linux.",
+      "Bring a sample of your work in Cloud Computing."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Austin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-20",
+    "published_at": "2026-12-26T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0010",
+    "slug": "visual-designer-intern-10",
+    "title": "Visual Designer Intern",
+    "company": {
+      "name": "Asterloom",
+      "id": "COMP-010",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Pune",
+    "city": "Pune",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 20300,
+      "max": 28420,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "6 months",
+    "skills": [
+      "Illustrator",
+      "Figma",
+      "Branding"
+    ],
+    "category": "Design",
+    "description": "Join the Design team at Asterloom to create a modular brand library. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Illustrator to create a modular brand library.",
+      "Review results with the Design lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Illustrator, Figma, Branding.",
+      "Bring a sample of your work in Design."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Pune"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-06",
+    "published_at": "2026-12-26T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0011",
+    "slug": "business-analyst-intern-11",
+    "title": "Business Analyst Intern",
+    "company": {
+      "name": "Cloudspoke",
+      "id": "COMP-011",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Hyderabad",
+    "city": "Hyderabad",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 26900,
+      "max": 37660,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "2 months",
+    "skills": [
+      "Excel",
+      "SQL",
+      "Strategy"
+    ],
+    "category": "Business",
+    "description": "Join the Business team at Cloudspoke to map procurement bottlenecks. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Excel to map procurement bottlenecks.",
+      "Review results with the Business lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Excel, SQL, Strategy.",
+      "Bring a sample of your work in Business."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Hyderabad"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-23",
+    "published_at": "2026-12-25T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0012",
+    "slug": "ai-engineer-intern-12",
+    "title": "AI Engineer Intern",
+    "company": {
+      "name": "NovaSprig",
+      "id": "COMP-012",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Delhi",
+    "city": "Delhi",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 26900,
+      "max": 37660,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "4 months",
+    "skills": [
+      "Python",
+      "NLP",
+      "Transformers"
+    ],
+    "category": "Artificial Intelligence",
+    "description": "Join the Artificial Intelligence team at NovaSprig to benchmark multilingual document search. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to benchmark multilingual document search.",
+      "Review results with the Artificial Intelligence lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, NLP, Transformers.",
+      "Bring a sample of your work in Artificial Intelligence."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Delhi"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-10",
+    "published_at": "2026-12-25T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0013",
+    "slug": "devops-engineer-intern-13",
+    "title": "DevOps Engineer Intern",
+    "company": {
+      "name": "Loopquarry",
+      "id": "COMP-013",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Remote",
+    "city": null,
+    "country": "India",
+    "work_mode": "remote",
+    "experience_level": "student",
+    "salary": {
+      "min": 34600,
+      "max": 48440,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "3 months",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "category": "DevOps",
+    "description": "Join the DevOps team at Loopquarry to improve release pipelines. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Docker to improve release pipelines.",
+      "Review results with the DevOps lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Docker, Kubernetes, CI/CD.",
+      "Bring a sample of your work in DevOps."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Remote availability within India"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-27",
+    "published_at": "2026-12-24T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0014",
+    "slug": "full-stack-developer-intern-14",
+    "title": "Full Stack Developer Intern",
+    "company": {
+      "name": "Brightkite Labs",
+      "id": "COMP-014",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Bengaluru",
+    "city": "Bengaluru",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 37800,
+      "max": 52920,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "6 months",
+    "skills": [
+      "React",
+      "Node.js",
+      "SQL"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at Brightkite Labs to ship a reporting dashboard. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use React to ship a reporting dashboard.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, Node.js, SQL.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Bengaluru"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-16",
+    "published_at": "2026-12-24T13:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0015",
+    "slug": "mobile-developer-intern-15",
+    "title": "Mobile Developer Intern",
+    "company": {
+      "name": "Mintfold",
+      "id": "COMP-015",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Remote",
+    "city": null,
+    "country": "Worldwide",
+    "work_mode": "remote",
+    "experience_level": "student",
+    "salary": {
+      "min": 1700,
+      "max": 2380,
+      "currency": "USD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "2 months",
+    "skills": [
+      "Kotlin",
+      "Android",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at Mintfold to develop offline mobile features. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Kotlin to develop offline mobile features.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Kotlin, Android, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Remote availability within Worldwide"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-02",
+    "published_at": "2026-12-24T04:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0016",
+    "slug": "data-scientist-intern-16",
+    "title": "Data Scientist Intern",
+    "company": {
+      "name": "Fluxhaven",
+      "id": "COMP-016",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 21300,
+      "max": 29820,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "4 months",
+    "skills": [
+      "Python",
+      "Statistics",
+      "SQL"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at Fluxhaven to forecast regional demand. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to forecast regional demand.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, Statistics, SQL.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Mumbai"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-19",
+    "published_at": "2026-12-23T19:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0017",
+    "slug": "frontend-developer-intern-17",
+    "title": "Frontend Developer Intern",
+    "company": {
+      "name": "EmberDock",
+      "id": "COMP-006",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "London",
+    "city": "London",
+    "country": "United Kingdom",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 1300,
+      "max": 1820,
+      "currency": "GBP",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "3 months",
+    "skills": [
+      "React",
+      "TypeScript",
+      "CSS"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at EmberDock to build accessible checkout screens. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use React to build accessible checkout screens.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, TypeScript, CSS.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in London"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-06",
+    "published_at": "2026-12-23T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0018",
+    "slug": "product-designer-intern-18",
+    "title": "Product Designer Intern",
+    "company": {
+      "name": "Pixelgrove",
+      "id": "COMP-007",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 1700,
+      "max": 2380,
+      "currency": "EUR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "6 months",
+    "skills": [
+      "Figma",
+      "Prototyping",
+      "User Research"
+    ],
+    "category": "UI/UX",
+    "description": "Join the UI/UX team at Pixelgrove to test mobile onboarding flows. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Figma to test mobile onboarding flows.",
+      "Review results with the UI/UX lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Figma, Prototyping, User Research.",
+      "Bring a sample of your work in UI/UX."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Berlin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-23",
+    "published_at": "2026-12-23T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0019",
+    "slug": "data-analyst-intern-19",
+    "title": "Data Analyst Intern",
+    "company": {
+      "name": "VelaNorth",
+      "id": "COMP-008",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 0,
+      "max": 0,
+      "currency": "CAD",
+      "period": "month"
+    },
+    "is_paid": false,
+    "duration": "2 months",
+    "skills": [
+      "SQL",
+      "Python",
+      "Tableau"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at VelaNorth to model customer retention by cohort. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use SQL to model customer retention by cohort.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SQL, Python, Tableau.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Toronto"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-12",
+    "published_at": "2026-12-22T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0020",
+    "slug": "backend-engineer-intern-20",
+    "title": "Backend Engineer Intern",
+    "company": {
+      "name": "CobaltFin",
+      "id": "COMP-009",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 2400,
+      "max": 3360,
+      "currency": "SGD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "4 months",
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at CobaltFin to implement inventory synchronization. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to implement inventory synchronization.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PostgreSQL, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Singapore"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-29",
+    "published_at": "2026-12-22T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0021",
+    "slug": "growth-marketer-intern-21",
+    "title": "Growth Marketer Intern",
+    "company": {
+      "name": "Asterloom",
+      "id": "COMP-010",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 3200,
+      "max": 4480,
+      "currency": "AUD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "3 months",
+    "skills": [
+      "SEO",
+      "Analytics",
+      "Copywriting"
+    ],
+    "category": "Marketing",
+    "description": "Join the Marketing team at Asterloom to compare campaign conversion rates. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use SEO to compare campaign conversion rates.",
+      "Review results with the Marketing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SEO, Analytics, Copywriting.",
+      "Bring a sample of your work in Marketing."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Sydney"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-15",
+    "published_at": "2026-12-21T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0022",
+    "slug": "ml-engineer-intern-22",
+    "title": "ML Engineer Intern",
+    "company": {
+      "name": "Cloudspoke",
+      "id": "COMP-011",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Austin",
+    "city": "Austin",
+    "country": "United States",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 2000,
+      "max": 2800,
+      "currency": "USD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "6 months",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Pandas"
+    ],
+    "category": "Machine Learning",
+    "description": "Join the Machine Learning team at Cloudspoke to evaluate recommendation models. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to evaluate recommendation models.",
+      "Review results with the Machine Learning lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PyTorch, Pandas.",
+      "Bring a sample of your work in Machine Learning."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Austin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-02",
+    "published_at": "2026-12-21T13:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0023",
+    "slug": "financial-analyst-intern-23",
+    "title": "Financial Analyst Intern",
+    "company": {
+      "name": "NovaSprig",
+      "id": "COMP-012",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Pune",
+    "city": "Pune",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 18400,
+      "max": 25760,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "2 months",
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Accounting"
+    ],
+    "category": "Finance",
+    "description": "Join the Finance team at NovaSprig to prepare quarterly cash flow forecasts. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Excel to prepare quarterly cash flow forecasts.",
+      "Review results with the Finance lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Excel, Forecasting, Accounting.",
+      "Bring a sample of your work in Finance."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Pune"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-19",
+    "published_at": "2026-12-21T04:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0024",
+    "slug": "security-analyst-intern-24",
+    "title": "Security Analyst Intern",
+    "company": {
+      "name": "Loopquarry",
+      "id": "COMP-013",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Hyderabad",
+    "city": "Hyderabad",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 24600,
+      "max": 34440,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "4 months",
+    "skills": [
+      "Linux",
+      "Networking",
+      "SIEM"
+    ],
+    "category": "Cybersecurity",
+    "description": "Join the Cybersecurity team at Loopquarry to triage identity alerts. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Linux to triage identity alerts.",
+      "Review results with the Cybersecurity lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Linux, Networking, SIEM.",
+      "Bring a sample of your work in Cybersecurity."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Hyderabad"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-08",
+    "published_at": "2026-12-20T19:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0025",
+    "slug": "cloud-engineer-intern-25",
+    "title": "Cloud Engineer Intern",
+    "company": {
+      "name": "Brightkite Labs",
+      "id": "COMP-014",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Delhi",
+    "city": "Delhi",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 24800,
+      "max": 34720,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "3 months",
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Linux"
+    ],
+    "category": "Cloud Computing",
+    "description": "Join the Cloud Computing team at Brightkite Labs to automate deployment environments. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use AWS to automate deployment environments.",
+      "Review results with the Cloud Computing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with AWS, Terraform, Linux.",
+      "Bring a sample of your work in Cloud Computing."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Delhi"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-25",
+    "published_at": "2026-12-20T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0026",
+    "slug": "visual-designer-intern-26",
+    "title": "Visual Designer Intern",
+    "company": {
+      "name": "Mintfold",
+      "id": "COMP-015",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Remote",
+    "city": null,
+    "country": "India",
+    "work_mode": "remote",
+    "experience_level": "student",
+    "salary": {
+      "min": 32000,
+      "max": 44800,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "6 months",
+    "skills": [
+      "Illustrator",
+      "Figma",
+      "Branding"
+    ],
+    "category": "Design",
+    "description": "Join the Design team at Mintfold to create a modular brand library. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Illustrator to create a modular brand library.",
+      "Review results with the Design lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Illustrator, Figma, Branding.",
+      "Bring a sample of your work in Design."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Remote availability within India"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-11",
+    "published_at": "2026-12-20T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0027",
+    "slug": "business-analyst-intern-27",
+    "title": "Business Analyst Intern",
+    "company": {
+      "name": "Fluxhaven",
+      "id": "COMP-016",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Bengaluru",
+    "city": "Bengaluru",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 35200,
+      "max": 49280,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "2 months",
+    "skills": [
+      "Excel",
+      "SQL",
+      "Strategy"
+    ],
+    "category": "Business",
+    "description": "Join the Business team at Fluxhaven to map procurement bottlenecks. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Excel to map procurement bottlenecks.",
+      "Review results with the Business lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Excel, SQL, Strategy.",
+      "Bring a sample of your work in Business."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Bengaluru"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-28",
+    "published_at": "2026-12-19T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0028",
+    "slug": "ai-engineer-intern-28",
+    "title": "AI Engineer Intern",
+    "company": {
+      "name": "Orbitlane",
+      "id": "COMP-001",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Remote",
+    "city": null,
+    "country": "Worldwide",
+    "work_mode": "remote",
+    "experience_level": "student",
+    "salary": {
+      "min": 2900,
+      "max": 4060,
+      "currency": "USD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "4 months",
+    "skills": [
+      "Python",
+      "NLP",
+      "Transformers"
+    ],
+    "category": "Artificial Intelligence",
+    "description": "Join the Artificial Intelligence team at Orbitlane to benchmark multilingual document search. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to benchmark multilingual document search.",
+      "Review results with the Artificial Intelligence lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, NLP, Transformers.",
+      "Bring a sample of your work in Artificial Intelligence."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Remote availability within Worldwide"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-15",
+    "published_at": "2026-12-19T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0029",
+    "slug": "devops-engineer-intern-29",
+    "title": "DevOps Engineer Intern",
+    "company": {
+      "name": "FormaNest",
+      "id": "COMP-002",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 19000,
+      "max": 26600,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "3 months",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "category": "DevOps",
+    "description": "Join the DevOps team at FormaNest to improve release pipelines. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Docker to improve release pipelines.",
+      "Review results with the DevOps lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Docker, Kubernetes, CI/CD.",
+      "Bring a sample of your work in DevOps."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Mumbai"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-04",
+    "published_at": "2026-12-18T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0030",
+    "slug": "full-stack-developer-intern-30",
+    "title": "Full Stack Developer Intern",
+    "company": {
+      "name": "Stackmint",
+      "id": "COMP-003",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "London",
+    "city": "London",
+    "country": "United Kingdom",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 0,
+      "max": 0,
+      "currency": "GBP",
+      "period": "month"
+    },
+    "is_paid": false,
+    "duration": "6 months",
+    "skills": [
+      "React",
+      "Node.js",
+      "SQL"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at Stackmint to ship a reporting dashboard. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use React to ship a reporting dashboard.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, Node.js, SQL.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in London"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-21",
+    "published_at": "2026-12-18T13:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0031",
+    "slug": "mobile-developer-intern-31",
+    "title": "Mobile Developer Intern",
+    "company": {
+      "name": "QuillPeak",
+      "id": "COMP-004",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 1500,
+      "max": 2100,
+      "currency": "EUR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "2 months",
+    "skills": [
+      "Kotlin",
+      "Android",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at QuillPeak to develop offline mobile features. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Kotlin to develop offline mobile features.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Kotlin, Android, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Berlin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-07",
+    "published_at": "2026-12-18T04:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0032",
+    "slug": "data-scientist-intern-32",
+    "title": "Data Scientist Intern",
+    "company": {
+      "name": "LumoGrid",
+      "id": "COMP-005",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 2200,
+      "max": 3080,
+      "currency": "CAD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "4 months",
+    "skills": [
+      "Python",
+      "Statistics",
+      "SQL"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at LumoGrid to forecast regional demand. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to forecast regional demand.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, Statistics, SQL.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Toronto"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-24",
+    "published_at": "2026-12-17T19:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0033",
+    "slug": "frontend-developer-intern-33",
+    "title": "Frontend Developer Intern",
+    "company": {
+      "name": "Cloudspoke",
+      "id": "COMP-011",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 2200,
+      "max": 3080,
+      "currency": "SGD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "3 months",
+    "skills": [
+      "React",
+      "TypeScript",
+      "CSS"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at Cloudspoke to build accessible checkout screens. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use React to build accessible checkout screens.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, TypeScript, CSS.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Singapore"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-11",
+    "published_at": "2026-12-17T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0034",
+    "slug": "product-designer-intern-34",
+    "title": "Product Designer Intern",
+    "company": {
+      "name": "NovaSprig",
+      "id": "COMP-012",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 3000,
+      "max": 4200,
+      "currency": "AUD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "6 months",
+    "skills": [
+      "Figma",
+      "Prototyping",
+      "User Research"
+    ],
+    "category": "UI/UX",
+    "description": "Join the UI/UX team at NovaSprig to test mobile onboarding flows. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Figma to test mobile onboarding flows.",
+      "Review results with the UI/UX lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Figma, Prototyping, User Research.",
+      "Bring a sample of your work in UI/UX."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Sydney"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-28",
+    "published_at": "2026-12-17T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0035",
+    "slug": "data-analyst-intern-35",
+    "title": "Data Analyst Intern",
+    "company": {
+      "name": "Loopquarry",
+      "id": "COMP-013",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Austin",
+    "city": "Austin",
+    "country": "United States",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 3400,
+      "max": 4760,
+      "currency": "USD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "2 months",
+    "skills": [
+      "SQL",
+      "Python",
+      "Tableau"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at Loopquarry to model customer retention by cohort. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use SQL to model customer retention by cohort.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SQL, Python, Tableau.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Austin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-17",
+    "published_at": "2026-12-16T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0036",
+    "slug": "backend-engineer-intern-36",
+    "title": "Backend Engineer Intern",
+    "company": {
+      "name": "Brightkite Labs",
+      "id": "COMP-014",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Pune",
+    "city": "Pune",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "student",
+    "salary": {
+      "min": 16400,
+      "max": 22960,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "4 months",
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at Brightkite Labs to implement inventory synchronization. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to implement inventory synchronization.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PostgreSQL, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Pune"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-03",
+    "published_at": "2026-12-16T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0037",
+    "slug": "growth-marketer-intern-37",
+    "title": "Growth Marketer Intern",
+    "company": {
+      "name": "Mintfold",
+      "id": "COMP-015",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Hyderabad",
+    "city": "Hyderabad",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 22200,
+      "max": 31080,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "3 months",
+    "skills": [
+      "SEO",
+      "Analytics",
+      "Copywriting"
+    ],
+    "category": "Marketing",
+    "description": "Join the Marketing team at Mintfold to compare campaign conversion rates. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use SEO to compare campaign conversion rates.",
+      "Review results with the Marketing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SEO, Analytics, Copywriting.",
+      "Bring a sample of your work in Marketing."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Hyderabad"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-20",
+    "published_at": "2026-12-15T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0038",
+    "slug": "ml-engineer-intern-38",
+    "title": "ML Engineer Intern",
+    "company": {
+      "name": "Fluxhaven",
+      "id": "COMP-016",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Delhi",
+    "city": "Delhi",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 22600,
+      "max": 31640,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "6 months",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Pandas"
+    ],
+    "category": "Machine Learning",
+    "description": "Join the Machine Learning team at Fluxhaven to evaluate recommendation models. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to evaluate recommendation models.",
+      "Review results with the Machine Learning lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PyTorch, Pandas.",
+      "Bring a sample of your work in Machine Learning."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Delhi"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-07",
+    "published_at": "2026-12-15T13:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0039",
+    "slug": "financial-analyst-intern-39",
+    "title": "Financial Analyst Intern",
+    "company": {
+      "name": "Orbitlane",
+      "id": "COMP-001",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Remote",
+    "city": null,
+    "country": "India",
+    "work_mode": "remote",
+    "experience_level": "student",
+    "salary": {
+      "min": 29400,
+      "max": 41160,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "2 months",
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Accounting"
+    ],
+    "category": "Finance",
+    "description": "Join the Finance team at Orbitlane to prepare quarterly cash flow forecasts. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Excel to prepare quarterly cash flow forecasts.",
+      "Review results with the Finance lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Excel, Forecasting, Accounting.",
+      "Bring a sample of your work in Finance."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Remote availability within India"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-24",
+    "published_at": "2026-12-15T04:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0040",
+    "slug": "security-analyst-intern-40",
+    "title": "Security Analyst Intern",
+    "company": {
+      "name": "FormaNest",
+      "id": "COMP-002",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "internship",
+    "location": "Bengaluru",
+    "city": "Bengaluru",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "student",
+    "salary": {
+      "min": 32600,
+      "max": 45640,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": "4 months",
+    "skills": [
+      "Linux",
+      "Networking",
+      "SIEM"
+    ],
+    "category": "Cybersecurity",
+    "description": "Join the Cybersecurity team at FormaNest to triage identity alerts. Work with a dedicated mentor from initial research through delivery.",
+    "responsibilities": [
+      "Use Linux to triage identity alerts.",
+      "Review results with the Cybersecurity lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Linux, Networking, SIEM.",
+      "Bring a sample of your work in Cybersecurity."
+    ],
+    "eligibility": [
+      "Enrolled students or recent graduates",
+      "Available to work in Bengaluru"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-13",
+    "published_at": "2026-12-14T19:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  }
+]

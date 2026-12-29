@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "OPP-0041",
+    "slug": "cloud-engineer-41",
+    "title": "Cloud Engineer",
+    "company": {
+      "name": "Stackmint",
+      "id": "COMP-003",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Remote",
+    "city": null,
+    "country": "Worldwide",
+    "work_mode": "remote",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 102000,
+      "max": 142800,
+      "currency": "USD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Linux"
+    ],
+    "category": "Cloud Computing",
+    "description": "Join the Cloud Computing team at Stackmint to automate deployment environments. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use AWS to automate deployment environments.",
+      "Review results with the Cloud Computing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with AWS, Terraform, Linux.",
+      "Bring a sample of your work in Cloud Computing."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Remote availability within Worldwide"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-30",
+    "published_at": "2026-12-14T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0042",
+    "slug": "visual-designer-42",
+    "title": "Visual Designer",
+    "company": {
+      "name": "QuillPeak",
+      "id": "COMP-004",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "senior",
+    "salary": {
+      "min": 1225500,
+      "max": 1715700,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Illustrator",
+      "Figma",
+      "Branding"
+    ],
+    "category": "Design",
+    "description": "Join the Design team at QuillPeak to create a modular brand library. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Illustrator to create a modular brand library.",
+      "Review results with the Design lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Illustrator, Figma, Branding.",
+      "Bring a sample of your work in Design."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in Mumbai"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-16",
+    "published_at": "2026-12-14T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0043",
+    "slug": "business-analyst-43",
+    "title": "Business Analyst",
+    "company": {
+      "name": "LumoGrid",
+      "id": "COMP-005",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "London",
+    "city": "London",
+    "country": "United Kingdom",
+    "work_mode": "on-site",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 38300,
+      "max": 53620,
+      "currency": "GBP",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Excel",
+      "SQL",
+      "Strategy"
+    ],
+    "category": "Business",
+    "description": "Join the Business team at LumoGrid to map procurement bottlenecks. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Excel to map procurement bottlenecks.",
+      "Review results with the Business lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Excel, SQL, Strategy.",
+      "Bring a sample of your work in Business."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in London"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-03",
+    "published_at": "2026-12-13T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0044",
+    "slug": "ai-engineer-44",
+    "title": "AI Engineer",
+    "company": {
+      "name": "EmberDock",
+      "id": "COMP-006",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "work_mode": "hybrid",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 52100,
+      "max": 72940,
+      "currency": "EUR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "NLP",
+      "Transformers"
+    ],
+    "category": "Artificial Intelligence",
+    "description": "Join the Artificial Intelligence team at EmberDock to benchmark multilingual document search. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to benchmark multilingual document search.",
+      "Review results with the Artificial Intelligence lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, NLP, Transformers.",
+      "Bring a sample of your work in Artificial Intelligence."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in Berlin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-20",
+    "published_at": "2026-12-13T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0045",
+    "slug": "devops-engineer-45",
+    "title": "DevOps Engineer",
+    "company": {
+      "name": "Pixelgrove",
+      "id": "COMP-007",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "work_mode": "on-site",
+    "experience_level": "senior",
+    "salary": {
+      "min": 76300,
+      "max": 106820,
+      "currency": "CAD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "category": "DevOps",
+    "description": "Join the DevOps team at Pixelgrove to improve release pipelines. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Docker to improve release pipelines.",
+      "Review results with the DevOps lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Docker, Kubernetes, CI/CD.",
+      "Bring a sample of your work in DevOps."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in Toronto"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-09",
+    "published_at": "2026-12-12T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0046",
+    "slug": "full-stack-developer-46",
+    "title": "Full Stack Developer",
+    "company": {
+      "name": "VelaNorth",
+      "id": "COMP-008",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "work_mode": "hybrid",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 76500,
+      "max": 107100,
+      "currency": "SGD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "React",
+      "Node.js",
+      "SQL"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at VelaNorth to ship a reporting dashboard. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use React to ship a reporting dashboard.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, Node.js, SQL.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Singapore"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-26",
+    "published_at": "2026-12-12T13:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0047",
+    "slug": "mobile-developer-47",
+    "title": "Mobile Developer",
+    "company": {
+      "name": "CobaltFin",
+      "id": "COMP-009",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "work_mode": "on-site",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 104300,
+      "max": 146020,
+      "currency": "AUD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Kotlin",
+      "Android",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at CobaltFin to develop offline mobile features. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Kotlin to develop offline mobile features.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Kotlin, Android, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in Sydney"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-12",
+    "published_at": "2026-12-12T04:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0048",
+    "slug": "data-scientist-48",
+    "title": "Data Scientist",
+    "company": {
+      "name": "Asterloom",
+      "id": "COMP-010",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Austin",
+    "city": "Austin",
+    "country": "United States",
+    "work_mode": "on-site",
+    "experience_level": "senior",
+    "salary": {
+      "min": 118800,
+      "max": 166320,
+      "currency": "USD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "Statistics",
+      "SQL"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at Asterloom to forecast regional demand. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to forecast regional demand.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, Statistics, SQL.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in Austin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-29",
+    "published_at": "2026-12-11T19:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0049",
+    "slug": "frontend-developer-49",
+    "title": "Frontend Developer",
+    "company": {
+      "name": "Fluxhaven",
+      "id": "COMP-016",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Pune",
+    "city": "Pune",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 1057800,
+      "max": 1480920,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "React",
+      "TypeScript",
+      "CSS"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at Fluxhaven to build accessible checkout screens. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use React to build accessible checkout screens.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, TypeScript, CSS.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Pune"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-16",
+    "published_at": "2026-12-11T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0050",
+    "slug": "product-designer-50",
+    "title": "Product Designer",
+    "company": {
+      "name": "FormaNest",
+      "id": "COMP-002",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Remote",
+    "city": null,
+    "country": "Worldwide",
+    "work_mode": "remote",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 63800,
+      "max": 89320,
+      "currency": "USD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Figma",
+      "Prototyping",
+      "User Research"
+    ],
+    "category": "UI/UX",
+    "description": "Join the UI/UX team at FormaNest to test mobile onboarding flows. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Figma to test mobile onboarding flows.",
+      "Review results with the UI/UX lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Figma, Prototyping, User Research.",
+      "Bring a sample of your work in UI/UX."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Remote availability within Worldwide"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-05",
+    "published_at": "2026-12-11T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": true
+  },
+  {
+    "id": "OPP-0051",
+    "slug": "data-analyst-51",
+    "title": "Data Analyst",
+    "company": {
+      "name": "Stackmint",
+      "id": "COMP-003",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "senior",
+    "salary": {
+      "min": 798000,
+      "max": 1117200,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "SQL",
+      "Python",
+      "Tableau"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at Stackmint to model customer retention by cohort. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use SQL to model customer retention by cohort.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SQL, Python, Tableau.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in Mumbai"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-22",
+    "published_at": "2026-12-10T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": true
+  },
+  {
+    "id": "OPP-0052",
+    "slug": "backend-engineer-52",
+    "title": "Backend Engineer",
+    "company": {
+      "name": "Stackmint",
+      "id": "COMP-003",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Remote",
+    "city": null,
+    "country": "India",
+    "work_mode": "remote",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 1004400,
+      "max": 1406160,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at Stackmint to implement inventory synchronization. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to implement inventory synchronization.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PostgreSQL, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Remote availability within India"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-08",
+    "published_at": "2026-12-10T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0053",
+    "slug": "growth-marketer-53",
+    "title": "Growth Marketer",
+    "company": {
+      "name": "QuillPeak",
+      "id": "COMP-004",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Bengaluru",
+    "city": "Bengaluru",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 1122000,
+      "max": 1570800,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "SEO",
+      "Analytics",
+      "Copywriting"
+    ],
+    "category": "Marketing",
+    "description": "Join the Marketing team at QuillPeak to compare campaign conversion rates. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use SEO to compare campaign conversion rates.",
+      "Review results with the Marketing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SEO, Analytics, Copywriting.",
+      "Bring a sample of your work in Marketing."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in Bengaluru"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-25",
+    "published_at": "2026-12-09T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": true
+  },
+  {
+    "id": "OPP-0054",
+    "slug": "ml-engineer-54",
+    "title": "ML Engineer",
+    "company": {
+      "name": "LumoGrid",
+      "id": "COMP-005",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Remote",
+    "city": null,
+    "country": "Worldwide",
+    "work_mode": "remote",
+    "experience_level": "senior",
+    "salary": {
+      "min": 94400,
+      "max": 132160,
+      "currency": "USD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Pandas"
+    ],
+    "category": "Machine Learning",
+    "description": "Join the Machine Learning team at LumoGrid to evaluate recommendation models. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to evaluate recommendation models.",
+      "Review results with the Machine Learning lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PyTorch, Pandas.",
+      "Bring a sample of your work in Machine Learning."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Remote availability within Worldwide"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-12",
+    "published_at": "2026-12-09T13:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0055",
+    "slug": "financial-analyst-55",
+    "title": "Financial Analyst",
+    "company": {
+      "name": "EmberDock",
+      "id": "COMP-006",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 1140000,
+      "max": 1596000,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Accounting"
+    ],
+    "category": "Finance",
+    "description": "Join the Finance team at EmberDock to prepare quarterly cash flow forecasts. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Excel to prepare quarterly cash flow forecasts.",
+      "Review results with the Finance lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Excel, Forecasting, Accounting.",
+      "Bring a sample of your work in Finance."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Mumbai"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-01",
+    "published_at": "2026-12-09T04:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0056",
+    "slug": "security-analyst-56",
+    "title": "Security Analyst",
+    "company": {
+      "name": "Pixelgrove",
+      "id": "COMP-007",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "London",
+    "city": "London",
+    "country": "United Kingdom",
+    "work_mode": "hybrid",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 65800,
+      "max": 92120,
+      "currency": "GBP",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Linux",
+      "Networking",
+      "SIEM"
+    ],
+    "category": "Cybersecurity",
+    "description": "Join the Cybersecurity team at Pixelgrove to triage identity alerts. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Linux to triage identity alerts.",
+      "Review results with the Cybersecurity lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Linux, Networking, SIEM.",
+      "Bring a sample of your work in Cybersecurity."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in London"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-18",
+    "published_at": "2026-12-08T19:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0057",
+    "slug": "cloud-engineer-57",
+    "title": "Cloud Engineer",
+    "company": {
+      "name": "VelaNorth",
+      "id": "COMP-008",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "work_mode": "on-site",
+    "experience_level": "senior",
+    "salary": {
+      "min": 46500,
+      "max": 65100,
+      "currency": "EUR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Linux"
+    ],
+    "category": "Cloud Computing",
+    "description": "Join the Cloud Computing team at VelaNorth to automate deployment environments. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use AWS to automate deployment environments.",
+      "Review results with the Cloud Computing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with AWS, Terraform, Linux.",
+      "Bring a sample of your work in Cloud Computing."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in Berlin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-04",
+    "published_at": "2026-12-08T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0058",
+    "slug": "visual-designer-58",
+    "title": "Visual Designer",
+    "company": {
+      "name": "CobaltFin",
+      "id": "COMP-009",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "work_mode": "on-site",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 68900,
+      "max": 96460,
+      "currency": "CAD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Illustrator",
+      "Figma",
+      "Branding"
+    ],
+    "category": "Design",
+    "description": "Join the Design team at CobaltFin to create a modular brand library. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Illustrator to create a modular brand library.",
+      "Review results with the Design lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Illustrator, Figma, Branding.",
+      "Bring a sample of your work in Design."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Toronto"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-21",
+    "published_at": "2026-12-08T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0059",
+    "slug": "business-analyst-59",
+    "title": "Business Analyst",
+    "company": {
+      "name": "Asterloom",
+      "id": "COMP-010",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "work_mode": "hybrid",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 69800,
+      "max": 97720,
+      "currency": "SGD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Excel",
+      "SQL",
+      "Strategy"
+    ],
+    "category": "Business",
+    "description": "Join the Business team at Asterloom to map procurement bottlenecks. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Excel to map procurement bottlenecks.",
+      "Review results with the Business lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Excel, SQL, Strategy.",
+      "Bring a sample of your work in Business."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in Singapore"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-08",
+    "published_at": "2026-12-07T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0060",
+    "slug": "ai-engineer-60",
+    "title": "AI Engineer",
+    "company": {
+      "name": "Cloudspoke",
+      "id": "COMP-011",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "work_mode": "on-site",
+    "experience_level": "senior",
+    "salary": {
+      "min": 95900,
+      "max": 134260,
+      "currency": "AUD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "NLP",
+      "Transformers"
+    ],
+    "category": "Artificial Intelligence",
+    "description": "Join the Artificial Intelligence team at Cloudspoke to benchmark multilingual document search. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to benchmark multilingual document search.",
+      "Review results with the Artificial Intelligence lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, NLP, Transformers.",
+      "Bring a sample of your work in Artificial Intelligence."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in Sydney"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-25",
+    "published_at": "2026-12-07T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0061",
+    "slug": "devops-engineer-61",
+    "title": "DevOps Engineer",
+    "company": {
+      "name": "NovaSprig",
+      "id": "COMP-012",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Austin",
+    "city": "Austin",
+    "country": "United States",
+    "work_mode": "hybrid",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 109900,
+      "max": 153860,
+      "currency": "USD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "category": "DevOps",
+    "description": "Join the DevOps team at NovaSprig to improve release pipelines. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Docker to improve release pipelines.",
+      "Review results with the DevOps lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Docker, Kubernetes, CI/CD.",
+      "Bring a sample of your work in DevOps."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Austin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-14",
+    "published_at": "2026-12-06T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": true
+  },
+  {
+    "id": "OPP-0062",
+    "slug": "full-stack-developer-62",
+    "title": "Full Stack Developer",
+    "company": {
+      "name": "Loopquarry",
+      "id": "COMP-013",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Pune",
+    "city": "Pune",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 984000,
+      "max": 1377600,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "React",
+      "Node.js",
+      "SQL"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at Loopquarry to ship a reporting dashboard. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use React to ship a reporting dashboard.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, Node.js, SQL.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in Pune"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-31",
+    "published_at": "2026-12-06T13:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0063",
+    "slug": "mobile-developer-63",
+    "title": "Mobile Developer",
+    "company": {
+      "name": "Brightkite Labs",
+      "id": "COMP-014",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Hyderabad",
+    "city": "Hyderabad",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "senior",
+    "salary": {
+      "min": 1277100,
+      "max": 1787940,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Kotlin",
+      "Android",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at Brightkite Labs to develop offline mobile features. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Kotlin to develop offline mobile features.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Kotlin, Android, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in Hyderabad"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-17",
+    "published_at": "2026-12-06T04:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0064",
+    "slug": "data-scientist-64",
+    "title": "Data Scientist",
+    "company": {
+      "name": "Mintfold",
+      "id": "COMP-015",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Delhi",
+    "city": "Delhi",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 682500,
+      "max": 955500,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "Statistics",
+      "SQL"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at Mintfold to forecast regional demand. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to forecast regional demand.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, Statistics, SQL.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Delhi"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-04",
+    "published_at": "2026-12-05T19:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0065",
+    "slug": "frontend-developer-65",
+    "title": "Frontend Developer",
+    "company": {
+      "name": "LumoGrid",
+      "id": "COMP-005",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Remote",
+    "city": null,
+    "country": "India",
+    "work_mode": "remote",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 907200,
+      "max": 1270080,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "React",
+      "TypeScript",
+      "CSS"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at LumoGrid to build accessible checkout screens. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use React to build accessible checkout screens.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, TypeScript, CSS.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Remote availability within India"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-21",
+    "published_at": "2026-12-05T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0066",
+    "slug": "product-designer-66",
+    "title": "Product Designer",
+    "company": {
+      "name": "EmberDock",
+      "id": "COMP-006",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Bengaluru",
+    "city": "Bengaluru",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "senior",
+    "salary": {
+      "min": 1023000,
+      "max": 1432200,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Figma",
+      "Prototyping",
+      "User Research"
+    ],
+    "category": "UI/UX",
+    "description": "Join the UI/UX team at EmberDock to test mobile onboarding flows. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Figma to test mobile onboarding flows.",
+      "Review results with the UI/UX lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Figma, Prototyping, User Research.",
+      "Bring a sample of your work in UI/UX."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in Bengaluru"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-10",
+    "published_at": "2026-12-05T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0067",
+    "slug": "data-analyst-67",
+    "title": "Data Analyst",
+    "company": {
+      "name": "Pixelgrove",
+      "id": "COMP-007",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Remote",
+    "city": null,
+    "country": "Worldwide",
+    "work_mode": "remote",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 86700,
+      "max": 121380,
+      "currency": "USD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "SQL",
+      "Python",
+      "Tableau"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at Pixelgrove to model customer retention by cohort. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use SQL to model customer retention by cohort.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SQL, Python, Tableau.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Remote availability within Worldwide"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-27",
+    "published_at": "2026-12-04T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0068",
+    "slug": "backend-engineer-68",
+    "title": "Backend Engineer",
+    "company": {
+      "name": "VelaNorth",
+      "id": "COMP-008",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 1054500,
+      "max": 1476300,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at VelaNorth to implement inventory synchronization. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to implement inventory synchronization.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PostgreSQL, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in Mumbai"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-13",
+    "published_at": "2026-12-04T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0069",
+    "slug": "growth-marketer-69",
+    "title": "Growth Marketer",
+    "company": {
+      "name": "CobaltFin",
+      "id": "COMP-009",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "London",
+    "city": "London",
+    "country": "United Kingdom",
+    "work_mode": "hybrid",
+    "experience_level": "senior",
+    "salary": {
+      "min": 61200,
+      "max": 85680,
+      "currency": "GBP",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "SEO",
+      "Analytics",
+      "Copywriting"
+    ],
+    "category": "Marketing",
+    "description": "Join the Marketing team at CobaltFin to compare campaign conversion rates. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use SEO to compare campaign conversion rates.",
+      "Review results with the Marketing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SEO, Analytics, Copywriting.",
+      "Bring a sample of your work in Marketing."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in London"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-30",
+    "published_at": "2026-12-03T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0070",
+    "slug": "ml-engineer-70",
+    "title": "ML Engineer",
+    "company": {
+      "name": "Asterloom",
+      "id": "COMP-010",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "work_mode": "on-site",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 80000,
+      "max": 112000,
+      "currency": "EUR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Pandas"
+    ],
+    "category": "Machine Learning",
+    "description": "Join the Machine Learning team at Asterloom to evaluate recommendation models. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to evaluate recommendation models.",
+      "Review results with the Machine Learning lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PyTorch, Pandas.",
+      "Bring a sample of your work in Machine Learning."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Berlin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-17",
+    "published_at": "2026-12-03T13:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0071",
+    "slug": "financial-analyst-71",
+    "title": "Financial Analyst",
+    "company": {
+      "name": "Cloudspoke",
+      "id": "COMP-011",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "work_mode": "hybrid",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 61500,
+      "max": 86100,
+      "currency": "CAD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Accounting"
+    ],
+    "category": "Finance",
+    "description": "Join the Finance team at Cloudspoke to prepare quarterly cash flow forecasts. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Excel to prepare quarterly cash flow forecasts.",
+      "Review results with the Finance lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Excel, Forecasting, Accounting.",
+      "Bring a sample of your work in Finance."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in Toronto"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-06",
+    "published_at": "2026-12-03T04:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0072",
+    "slug": "security-analyst-72",
+    "title": "Security Analyst",
+    "company": {
+      "name": "NovaSprig",
+      "id": "COMP-012",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "work_mode": "on-site",
+    "experience_level": "senior",
+    "salary": {
+      "min": 63000,
+      "max": 88200,
+      "currency": "SGD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Linux",
+      "Networking",
+      "SIEM"
+    ],
+    "category": "Cybersecurity",
+    "description": "Join the Cybersecurity team at NovaSprig to triage identity alerts. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Linux to triage identity alerts.",
+      "Review results with the Cybersecurity lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Linux, Networking, SIEM.",
+      "Bring a sample of your work in Cybersecurity."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in Singapore"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-23",
+    "published_at": "2026-12-02T19:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0073",
+    "slug": "cloud-engineer-73",
+    "title": "Cloud Engineer",
+    "company": {
+      "name": "Loopquarry",
+      "id": "COMP-013",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "work_mode": "on-site",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 87400,
+      "max": 122360,
+      "currency": "AUD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Linux"
+    ],
+    "category": "Cloud Computing",
+    "description": "Join the Cloud Computing team at Loopquarry to automate deployment environments. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use AWS to automate deployment environments.",
+      "Review results with the Cloud Computing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with AWS, Terraform, Linux.",
+      "Bring a sample of your work in Cloud Computing."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Sydney"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-09",
+    "published_at": "2026-12-02T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0074",
+    "slug": "visual-designer-74",
+    "title": "Visual Designer",
+    "company": {
+      "name": "Brightkite Labs",
+      "id": "COMP-014",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Austin",
+    "city": "Austin",
+    "country": "United States",
+    "work_mode": "hybrid",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 101000,
+      "max": 141400,
+      "currency": "USD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Illustrator",
+      "Figma",
+      "Branding"
+    ],
+    "category": "Design",
+    "description": "Join the Design team at Brightkite Labs to create a modular brand library. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Illustrator to create a modular brand library.",
+      "Review results with the Design lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Illustrator, Figma, Branding.",
+      "Bring a sample of your work in Design."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in Austin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-26",
+    "published_at": "2026-12-02T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0075",
+    "slug": "business-analyst-75",
+    "title": "Business Analyst",
+    "company": {
+      "name": "Mintfold",
+      "id": "COMP-015",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Pune",
+    "city": "Pune",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "senior",
+    "salary": {
+      "min": 910200,
+      "max": 1274280,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Excel",
+      "SQL",
+      "Strategy"
+    ],
+    "category": "Business",
+    "description": "Join the Business team at Mintfold to map procurement bottlenecks. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Excel to map procurement bottlenecks.",
+      "Review results with the Business lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Excel, SQL, Strategy.",
+      "Bring a sample of your work in Business."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in Pune"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-13",
+    "published_at": "2026-12-01T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0076",
+    "slug": "ai-engineer-76",
+    "title": "AI Engineer",
+    "company": {
+      "name": "Fluxhaven",
+      "id": "COMP-016",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Hyderabad",
+    "city": "Hyderabad",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 1188000,
+      "max": 1663200,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "NLP",
+      "Transformers"
+    ],
+    "category": "Artificial Intelligence",
+    "description": "Join the Artificial Intelligence team at Fluxhaven to benchmark multilingual document search. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to benchmark multilingual document search.",
+      "Review results with the Artificial Intelligence lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, NLP, Transformers.",
+      "Bring a sample of your work in Artificial Intelligence."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Hyderabad"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-02",
+    "published_at": "2026-12-01T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0077",
+    "slug": "devops-engineer-77",
+    "title": "DevOps Engineer",
+    "company": {
+      "name": "Orbitlane",
+      "id": "COMP-001",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Delhi",
+    "city": "Delhi",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 1173900,
+      "max": 1643460,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "category": "DevOps",
+    "description": "Join the DevOps team at Orbitlane to improve release pipelines. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Docker to improve release pipelines.",
+      "Review results with the DevOps lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Docker, Kubernetes, CI/CD.",
+      "Bring a sample of your work in DevOps."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in Delhi"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-19",
+    "published_at": "2026-11-30T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0078",
+    "slug": "full-stack-developer-78",
+    "title": "Full Stack Developer",
+    "company": {
+      "name": "FormaNest",
+      "id": "COMP-002",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Remote",
+    "city": null,
+    "country": "India",
+    "work_mode": "remote",
+    "experience_level": "senior",
+    "salary": {
+      "min": 810000,
+      "max": 1134000,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "React",
+      "Node.js",
+      "SQL"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at FormaNest to ship a reporting dashboard. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use React to ship a reporting dashboard.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, Node.js, SQL.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Remote availability within India"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-05",
+    "published_at": "2026-11-30T13:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0079",
+    "slug": "mobile-developer-79",
+    "title": "Mobile Developer",
+    "company": {
+      "name": "Stackmint",
+      "id": "COMP-003",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Bengaluru",
+    "city": "Bengaluru",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 924000,
+      "max": 1293600,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Kotlin",
+      "Android",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at Stackmint to develop offline mobile features. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Kotlin to develop offline mobile features.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Kotlin, Android, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Bengaluru"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-22",
+    "published_at": "2026-11-30T04:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0080",
+    "slug": "data-scientist-80",
+    "title": "Data Scientist",
+    "company": {
+      "name": "QuillPeak",
+      "id": "COMP-004",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "full-time",
+    "location": "Remote",
+    "city": null,
+    "country": "Worldwide",
+    "work_mode": "remote",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 79100,
+      "max": 110740,
+      "currency": "USD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "Statistics",
+      "SQL"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at QuillPeak to forecast regional demand. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to forecast regional demand.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, Statistics, SQL.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Remote availability within Worldwide"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-09",
+    "published_at": "2026-11-29T19:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0081",
+    "slug": "frontend-developer-graduate-programme-81",
+    "title": "Frontend Developer Graduate Programme",
+    "company": {
+      "name": "Asterloom",
+      "id": "COMP-010",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "graduate programme",
+    "location": "Mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "graduate",
+    "salary": {
+      "min": 969000,
+      "max": 1356600,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "React",
+      "TypeScript",
+      "CSS"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at Asterloom to build accessible checkout screens. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use React to build accessible checkout screens.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, TypeScript, CSS.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "Graduating in 2026 or 2027",
+      "Available to work in Mumbai"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-26",
+    "published_at": "2026-11-29T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": true
+  },
+  {
+    "id": "OPP-0082",
+    "slug": "product-designer-graduate-programme-82",
+    "title": "Product Designer Graduate Programme",
+    "company": {
+      "name": "Cloudspoke",
+      "id": "COMP-011",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "graduate programme",
+    "location": "London",
+    "city": "London",
+    "country": "United Kingdom",
+    "work_mode": "on-site",
+    "experience_level": "graduate",
+    "salary": {
+      "min": 56600,
+      "max": 79240,
+      "currency": "GBP",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Figma",
+      "Prototyping",
+      "User Research"
+    ],
+    "category": "UI/UX",
+    "description": "Join the UI/UX team at Cloudspoke to test mobile onboarding flows. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Figma to test mobile onboarding flows.",
+      "Review results with the UI/UX lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Figma, Prototyping, User Research.",
+      "Bring a sample of your work in UI/UX."
+    ],
+    "eligibility": [
+      "Graduating in 2026 or 2027",
+      "Available to work in London"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-15",
+    "published_at": "2026-11-29T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0083",
+    "slug": "data-analyst-graduate-programme-83",
+    "title": "Data Analyst Graduate Programme",
+    "company": {
+      "name": "NovaSprig",
+      "id": "COMP-012",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "graduate programme",
+    "location": "Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "work_mode": "on-site",
+    "experience_level": "graduate",
+    "salary": {
+      "min": 74400,
+      "max": 104160,
+      "currency": "EUR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "SQL",
+      "Python",
+      "Tableau"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at NovaSprig to model customer retention by cohort. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use SQL to model customer retention by cohort.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SQL, Python, Tableau.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "Graduating in 2026 or 2027",
+      "Available to work in Berlin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-01",
+    "published_at": "2026-11-28T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0084",
+    "slug": "backend-engineer-graduate-programme-84",
+    "title": "Backend Engineer Graduate Programme",
+    "company": {
+      "name": "Loopquarry",
+      "id": "COMP-013",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "graduate programme",
+    "location": "Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "work_mode": "hybrid",
+    "experience_level": "graduate",
+    "salary": {
+      "min": 105800,
+      "max": 148120,
+      "currency": "CAD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at Loopquarry to implement inventory synchronization. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to implement inventory synchronization.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PostgreSQL, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "Graduating in 2026 or 2027",
+      "Available to work in Toronto"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-18",
+    "published_at": "2026-11-28T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0085",
+    "slug": "growth-marketer-graduate-programme-85",
+    "title": "Growth Marketer Graduate Programme",
+    "company": {
+      "name": "Brightkite Labs",
+      "id": "COMP-014",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "graduate programme",
+    "location": "Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "work_mode": "on-site",
+    "experience_level": "graduate",
+    "salary": {
+      "min": 56300,
+      "max": 78820,
+      "currency": "SGD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "SEO",
+      "Analytics",
+      "Copywriting"
+    ],
+    "category": "Marketing",
+    "description": "Join the Marketing team at Brightkite Labs to compare campaign conversion rates. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use SEO to compare campaign conversion rates.",
+      "Review results with the Marketing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SEO, Analytics, Copywriting.",
+      "Bring a sample of your work in Marketing."
+    ],
+    "eligibility": [
+      "Graduating in 2026 or 2027",
+      "Available to work in Singapore"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-05",
+    "published_at": "2026-11-27T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0086",
+    "slug": "ml-engineer-graduate-programme-86",
+    "title": "ML Engineer Graduate Programme",
+    "company": {
+      "name": "Mintfold",
+      "id": "COMP-015",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "graduate programme",
+    "location": "Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "work_mode": "hybrid",
+    "experience_level": "graduate",
+    "salary": {
+      "min": 79000,
+      "max": 110600,
+      "currency": "AUD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Pandas"
+    ],
+    "category": "Machine Learning",
+    "description": "Join the Machine Learning team at Mintfold to evaluate recommendation models. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to evaluate recommendation models.",
+      "Review results with the Machine Learning lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PyTorch, Pandas.",
+      "Bring a sample of your work in Machine Learning."
+    ],
+    "eligibility": [
+      "Graduating in 2026 or 2027",
+      "Available to work in Sydney"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-22",
+    "published_at": "2026-11-27T13:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0087",
+    "slug": "financial-analyst-graduate-programme-87",
+    "title": "Financial Analyst Graduate Programme",
+    "company": {
+      "name": "Fluxhaven",
+      "id": "COMP-016",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "graduate programme",
+    "location": "Austin",
+    "city": "Austin",
+    "country": "United States",
+    "work_mode": "on-site",
+    "experience_level": "graduate",
+    "salary": {
+      "min": 92100,
+      "max": 128940,
+      "currency": "USD",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Excel",
+      "Forecasting",
+      "Accounting"
+    ],
+    "category": "Finance",
+    "description": "Join the Finance team at Fluxhaven to prepare quarterly cash flow forecasts. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Excel to prepare quarterly cash flow forecasts.",
+      "Review results with the Finance lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Excel, Forecasting, Accounting.",
+      "Bring a sample of your work in Finance."
+    ],
+    "eligibility": [
+      "Graduating in 2026 or 2027",
+      "Available to work in Austin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-11",
+    "published_at": "2026-11-27T04:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0088",
+    "slug": "security-analyst-graduate-programme-88",
+    "title": "Security Analyst Graduate Programme",
+    "company": {
+      "name": "Orbitlane",
+      "id": "COMP-001",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "graduate programme",
+    "location": "Pune",
+    "city": "Pune",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "graduate",
+    "salary": {
+      "min": 836400,
+      "max": 1170960,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Linux",
+      "Networking",
+      "SIEM"
+    ],
+    "category": "Cybersecurity",
+    "description": "Join the Cybersecurity team at Orbitlane to triage identity alerts. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Linux to triage identity alerts.",
+      "Review results with the Cybersecurity lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Linux, Networking, SIEM.",
+      "Bring a sample of your work in Cybersecurity."
+    ],
+    "eligibility": [
+      "Graduating in 2026 or 2027",
+      "Available to work in Pune"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-28",
+    "published_at": "2026-11-26T19:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0089",
+    "slug": "cloud-engineer-graduate-programme-89",
+    "title": "Cloud Engineer Graduate Programme",
+    "company": {
+      "name": "FormaNest",
+      "id": "COMP-002",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "graduate programme",
+    "location": "Hyderabad",
+    "city": "Hyderabad",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "graduate",
+    "salary": {
+      "min": 1098900,
+      "max": 1538460,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "AWS",
+      "Terraform",
+      "Linux"
+    ],
+    "category": "Cloud Computing",
+    "description": "Join the Cloud Computing team at FormaNest to automate deployment environments. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use AWS to automate deployment environments.",
+      "Review results with the Cloud Computing lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with AWS, Terraform, Linux.",
+      "Bring a sample of your work in Cloud Computing."
+    ],
+    "eligibility": [
+      "Graduating in 2026 or 2027",
+      "Available to work in Hyderabad"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-14",
+    "published_at": "2026-11-26T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0090",
+    "slug": "visual-designer-graduate-programme-90",
+    "title": "Visual Designer Graduate Programme",
+    "company": {
+      "name": "Stackmint",
+      "id": "COMP-003",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "graduate programme",
+    "location": "Delhi",
+    "city": "Delhi",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "graduate",
+    "salary": {
+      "min": 1092000,
+      "max": 1528800,
+      "currency": "INR",
+      "period": "year"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Illustrator",
+      "Figma",
+      "Branding"
+    ],
+    "category": "Design",
+    "description": "Join the Design team at Stackmint to create a modular brand library. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Illustrator to create a modular brand library.",
+      "Review results with the Design lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Illustrator, Figma, Branding.",
+      "Bring a sample of your work in Design."
+    ],
+    "eligibility": [
+      "Graduating in 2026 or 2027",
+      "Available to work in Delhi"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-01",
+    "published_at": "2026-11-26T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0091",
+    "slug": "business-analyst-91",
+    "title": "Business Analyst",
+    "company": {
+      "name": "QuillPeak",
+      "id": "COMP-004",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "part-time",
+    "location": "Remote",
+    "city": null,
+    "country": "India",
+    "work_mode": "remote",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 83600,
+      "max": 117040,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Excel",
+      "SQL",
+      "Strategy"
+    ],
+    "category": "Business",
+    "description": "Join the Business team at QuillPeak to map procurement bottlenecks. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Excel to map procurement bottlenecks.",
+      "Review results with the Business lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Excel, SQL, Strategy.",
+      "Bring a sample of your work in Business."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Remote availability within India"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-18",
+    "published_at": "2026-11-25T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0092",
+    "slug": "ai-engineer-92",
+    "title": "AI Engineer",
+    "company": {
+      "name": "LumoGrid",
+      "id": "COMP-005",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "contract",
+    "location": "Bengaluru",
+    "city": "Bengaluru",
+    "country": "India",
+    "work_mode": "on-site",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 49500,
+      "max": 69300,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "NLP",
+      "Transformers"
+    ],
+    "category": "Artificial Intelligence",
+    "description": "Join the Artificial Intelligence team at LumoGrid to benchmark multilingual document search. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to benchmark multilingual document search.",
+      "Review results with the Artificial Intelligence lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, NLP, Transformers.",
+      "Bring a sample of your work in Artificial Intelligence."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in Bengaluru"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-07",
+    "published_at": "2026-11-25T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0093",
+    "slug": "devops-engineer-93",
+    "title": "DevOps Engineer",
+    "company": {
+      "name": "EmberDock",
+      "id": "COMP-006",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "freelance",
+    "location": "Remote",
+    "city": null,
+    "country": "Worldwide",
+    "work_mode": "remote",
+    "experience_level": "senior",
+    "salary": {
+      "min": 4300,
+      "max": 6020,
+      "currency": "USD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "CI/CD"
+    ],
+    "category": "DevOps",
+    "description": "Join the DevOps team at EmberDock to improve release pipelines. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Docker to improve release pipelines.",
+      "Review results with the DevOps lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Docker, Kubernetes, CI/CD.",
+      "Bring a sample of your work in DevOps."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Remote availability within Worldwide"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-24",
+    "published_at": "2026-11-24T22:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0094",
+    "slug": "full-stack-developer-94",
+    "title": "Full Stack Developer",
+    "company": {
+      "name": "Pixelgrove",
+      "id": "COMP-007",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "part-time",
+    "location": "Mumbai",
+    "city": "Mumbai",
+    "country": "India",
+    "work_mode": "hybrid",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 53000,
+      "max": 74200,
+      "currency": "INR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "React",
+      "Node.js",
+      "SQL"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at Pixelgrove to ship a reporting dashboard. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use React to ship a reporting dashboard.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, Node.js, SQL.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Mumbai"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-10",
+    "published_at": "2026-11-24T13:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0095",
+    "slug": "mobile-developer-95",
+    "title": "Mobile Developer",
+    "company": {
+      "name": "VelaNorth",
+      "id": "COMP-008",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "contract",
+    "location": "London",
+    "city": "London",
+    "country": "United Kingdom",
+    "work_mode": "on-site",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 3100,
+      "max": 4340,
+      "currency": "GBP",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Kotlin",
+      "Android",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at VelaNorth to develop offline mobile features. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Kotlin to develop offline mobile features.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Kotlin, Android, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in London"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-27",
+    "published_at": "2026-11-24T04:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0096",
+    "slug": "data-scientist-96",
+    "title": "Data Scientist",
+    "company": {
+      "name": "CobaltFin",
+      "id": "COMP-009",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "freelance",
+    "location": "Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "work_mode": "hybrid",
+    "experience_level": "senior",
+    "salary": {
+      "min": 4100,
+      "max": 5740,
+      "currency": "EUR",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "Statistics",
+      "SQL"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at CobaltFin to forecast regional demand. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to forecast regional demand.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, Statistics, SQL.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in Berlin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-02-14",
+    "published_at": "2026-11-23T19:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0097",
+    "slug": "frontend-developer-97",
+    "title": "Frontend Developer",
+    "company": {
+      "name": "Mintfold",
+      "id": "COMP-015",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "part-time",
+    "location": "Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "work_mode": "on-site",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 5900,
+      "max": 8260,
+      "currency": "CAD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "React",
+      "TypeScript",
+      "CSS"
+    ],
+    "category": "Web Development",
+    "description": "Join the Web Development team at Mintfold to build accessible checkout screens. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use React to build accessible checkout screens.",
+      "Review results with the Web Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with React, TypeScript, CSS.",
+      "Bring a sample of your work in Web Development."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Toronto"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-03",
+    "published_at": "2026-11-23T10:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0098",
+    "slug": "product-designer-98",
+    "title": "Product Designer",
+    "company": {
+      "name": "Fluxhaven",
+      "id": "COMP-016",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "contract",
+    "location": "Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "work_mode": "on-site",
+    "experience_level": "mid-level",
+    "salary": {
+      "min": 5800,
+      "max": 8120,
+      "currency": "SGD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Figma",
+      "Prototyping",
+      "User Research"
+    ],
+    "category": "UI/UX",
+    "description": "Join the UI/UX team at Fluxhaven to test mobile onboarding flows. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Figma to test mobile onboarding flows.",
+      "Review results with the UI/UX lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Figma, Prototyping, User Research.",
+      "Bring a sample of your work in UI/UX."
+    ],
+    "eligibility": [
+      "3–5 years of relevant experience",
+      "Available to work in Singapore"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-03-20",
+    "published_at": "2026-11-23T01:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0099",
+    "slug": "data-analyst-99",
+    "title": "Data Analyst",
+    "company": {
+      "name": "Orbitlane",
+      "id": "COMP-001",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "freelance",
+    "location": "Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "work_mode": "hybrid",
+    "experience_level": "senior",
+    "salary": {
+      "min": 4200,
+      "max": 5880,
+      "currency": "AUD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "SQL",
+      "Python",
+      "Tableau"
+    ],
+    "category": "Data Science",
+    "description": "Join the Data Science team at Orbitlane to model customer retention by cohort. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use SQL to model customer retention by cohort.",
+      "Review results with the Data Science lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with SQL, Python, Tableau.",
+      "Bring a sample of your work in Data Science."
+    ],
+    "eligibility": [
+      "6+ years of relevant experience",
+      "Available to work in Sydney"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-06",
+    "published_at": "2026-11-22T16:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  },
+  {
+    "id": "OPP-0100",
+    "slug": "backend-engineer-100",
+    "title": "Backend Engineer",
+    "company": {
+      "name": "FormaNest",
+      "id": "COMP-002",
+      "logo": null,
+      "website": null
+    },
+    "opportunity_type": "part-time",
+    "location": "Austin",
+    "city": "Austin",
+    "country": "United States",
+    "work_mode": "on-site",
+    "experience_level": "entry-level",
+    "salary": {
+      "min": 5000,
+      "max": 7000,
+      "currency": "USD",
+      "period": "month"
+    },
+    "is_paid": true,
+    "duration": null,
+    "skills": [
+      "Python",
+      "PostgreSQL",
+      "Git"
+    ],
+    "category": "Software Development",
+    "description": "Join the Software Development team at FormaNest to implement inventory synchronization. Work with a cross-functional team from initial research through delivery.",
+    "responsibilities": [
+      "Use Python to implement inventory synchronization.",
+      "Review results with the Software Development lead and document next steps."
+    ],
+    "requirements": [
+      "Practical familiarity with Python, PostgreSQL, Git.",
+      "Bring a sample of your work in Software Development."
+    ],
+    "eligibility": [
+      "0–2 years of relevant experience",
+      "Available to work in Austin"
+    ],
+    "application_url": "/demo",
+    "application_deadline": "2027-04-23",
+    "published_at": "2026-11-22T07:00:00.000Z",
+    "source": "Demonstration dataset",
+    "status": "active",
+    "is_featured": false
+  }
+]
