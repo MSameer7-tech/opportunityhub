@@ -1,6 +1,10 @@
-id,title,company
-OPP-0001,Frontend Developer Intern,Orbitlane
-OPP-0002,Product Designer Intern,FormaNest
-OPP-0003,Data Analyst Intern,Stackmint
-OPP-0004,Backend Engineer Intern,QuillPeak
-OPP-0005,Growth Marketer Intern,LumoGrid
+Role,Stipend,Location
+Frontend Developer Intern,"₹25,000 – ₹35,000/mo","Bengaluru, India"
+Product Designer Intern,"$1,900 – $2,660/mo","Remote, Worldwide"
+Data Analyst Intern,"₹23,600 – ₹33,040/mo","Mumbai, India"
+Backend Engineer Intern,"£1,400 – £1,960/mo","London, United Kingdom"
+Growth Marketer Intern,"€1,800 – €2,520/mo","Berlin, Germany"
+ML Engineer Intern,"CA$2,600 – CA$3,640/mo","Toronto, Canada"
+Financial Analyst Intern,"SGD 2,600 – SGD 3,640/mo","Singapore, Singapore"
+Security Analyst Intern,Unpaid,"Sydney, Australia"
+Cloud Engineer Intern,"$2,200 – $3,080/mo","Austin, United States"

@@ -343,16 +343,19 @@ footer,
   flex: none;
 }
 .facts {
-  margin: 20px 0 16px;
   display: grid;
-  gap: 9px;
+  grid-template-columns: max-content 1fr;
+  gap: 8px 14px;
+  margin: 18px 0;
 }
-.facts span {
-  gap: 9px;
+.facts strong,
+.role-label {
+  font-weight: 600;
+  color: var(--muted);
 }
-.facts svg {
-  width: 17px;
-  height: 17px;
+.role-label {
+  display: block;
+  font-size: 12px;
 }
 .tags span {
   padding: 4px 9px;

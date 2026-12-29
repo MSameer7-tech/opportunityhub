@@ -48,42 +48,43 @@ for opportunity in opportunities:
 
 remote = [job for job in opportunities if job["work_mode"] == "remote"]
 print(remote[:5])`}</pre>
-      <h2>Scrape HTML and follow pagination</h2>
+      <h2>Scrape role, stipend and location</h2>
       <p>
-        Static pages contain nine cards each, except the last. Query filters run
-        in the browser. Use the JSON example for filtered results.
+        Each internship card holds three values. The labels sit outside the
+        selectors, so the extracted text is ready for CSV. For jobs, use .salary
+        instead of .stipend.
       </p>
       <pre>{`import requests
 from bs4 import BeautifulSoup
 
 base = "${base}"
-def page(path):
-    response = requests.get(base + path, timeout=15)
-    response.raise_for_status()
-    return BeautifulSoup(response.text, "html.parser")
+response = requests.get(base + "/internships", timeout=15)
+response.raise_for_status()
+soup = BeautifulSoup(response.content, "html.parser")
 
-soup = page("/opportunities")
 rows = []
-for doc in [soup] + [page(a["href"]) for a in soup.select(".pages a:not([aria-current])")]:
-    for card in doc.select("article.opportunity-card"):
-        title = card.select_one(".opportunity-title")
-        company = card.select_one(".company-name")
-        if title and company:
-            rows.append([title.get_text(strip=True), company.get_text(strip=True)])
-            print(*rows[-1])`}</pre>
+for card in soup.select(".opportunity-card"):
+    role = card.select_one(".role").get_text(strip=True)
+    stipend = card.select_one(".stipend").get_text(strip=True)
+    location = card.select_one(".location").get_text(strip=True)
+    print(role, stipend, location, sep=" | ")
+    rows.append([role, stipend, location])`}</pre>
       <h2>Export to CSV</h2>
-      <p>
-        Append this to the HTML example to write a header and one row per
-        listing.
-      </p>
       <pre>{`import csv
 
-with open("listings.csv", "w", newline="", encoding="utf-8") as file:
+with open("internships.csv", "w", newline="", encoding="utf-8") as file:
     writer = csv.writer(file)
-    writer.writerow(["title", "company"])
+    writer.writerow(["Role", "Stipend", "Location"])
     writer.writerows(rows)`}</pre>
+      <h2>Try another page</h2>
+      <p>
+        Replace /internships with /internships/page/2 in the request above. Each
+        full page has nine cards. Browser filters run locally, so use the JSON
+        example for filtered results.
+      </p>
       <h2>Selector reference</h2>
       <pre>{`article.opportunity-card
+  .role  .stipend  .location  .salary (jobs)
   .opportunity-title     .company-name
   .opportunity-location  .opportunity-type
   .salary-range          .posted-date

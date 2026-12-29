@@ -134,11 +134,4 @@ save("opportunities", rows);
 save("internships", rows.slice(0, 40));
 save("jobs", rows.slice(40));
 writeFileSync("public/sample.json", JSON.stringify(rows.slice(0, 5), null, 2));
-writeFileSync(
-  "public/sample.csv",
-  "id,title,company\n" +
-    rows
-      .slice(0, 5)
-      .map((j) => [j.id, j.title, j.company.name].join(","))
-      .join("\n"),
-);
+// public/sample.csv is a snapshot of the downloadable Python scraper output.

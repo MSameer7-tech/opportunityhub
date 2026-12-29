@@ -11,7 +11,6 @@ import {
   MapPin,
   ChevronDown,
   ArrowUpRight,
-  Wallet,
   Clock,
   Share2,
   Code2,
@@ -174,14 +173,20 @@ function Facts({ j }: { j: Job }) {
   return (
     <>
       <div className="facts">
-        <span className="opportunity-location">
-          <MapPin />
-          {place(j)}
-        </span>
-        <span className="salary-range">
-          <Wallet />
+        <strong>
+          {j.opportunity_type === "internship" ? "Stipend" : "Salary"}
+        </strong>
+        <span
+          className={
+            j.opportunity_type === "internship"
+              ? "salary-range stipend"
+              : "salary-range salary"
+          }
+        >
           {pay(j)}
         </span>
+        <strong>Location</strong>
+        <span className="opportunity-location location">{place(j)}</span>
       </div>
       <div className="tags">
         <span className="opportunity-type">{caps(j.opportunity_type)}</span>
@@ -205,7 +210,8 @@ export function Card({ j }: { j: Job }) {
       <div className="flex items-start gap-3">
         <Logo j={j} />
         <div className="grow">
-          <h2 className="opportunity-title">
+          <small className="role-label">Role</small>
+          <h2 className="opportunity-title role">
             <Link className="opportunity-link" to={"/opportunities/" + j.slug}>
               {j.title}
             </Link>
@@ -426,7 +432,7 @@ function Detail({ j, rows }: { j: Job; rows: Job[] }) {
           <Logo j={j} />
           <div className="grow">
             <small>Fictional demo listing</small>
-            <h1>{j.title}</h1>
+            <h1 className="role">{j.title}</h1>
             {j.company.name}
           </div>
           <Save j={j} />

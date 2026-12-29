@@ -41,7 +41,7 @@ python3 -m venv .venv
 .venv/bin/python public/scraper.py http://localhost:4173
 ```
 
-The last command writes sample.csv in the working directory. Supply the deployed origin as the argument to scrape a deployment. The check script verifies six files, pagination, card selectors and all detail pages.
+The last command writes the first page of internship roles, stipends and locations to internships.csv in the working directory. Supply the deployed origin as the argument to scrape a deployment. The check script verifies six files, pagination, card selectors and all detail pages.
 
 ```python
 import requests
@@ -53,10 +53,13 @@ response.raise_for_status()
 remote = [j for j in response.json() if j["work_mode"] == "remote"]
 print(len(remote))
 
-response = requests.get(base + "/opportunities", timeout=15)
+response = requests.get(base + "/internships", timeout=15)
 response.raise_for_status()
 for card in BeautifulSoup(response.text, "html.parser").select("article.opportunity-card"):
-    print(card["data-job-id"], card.select_one(".opportunity-title").get_text(strip=True))
+    role = card.select_one(".role").get_text(strip=True)
+    stipend = card.select_one(".stipend").get_text(strip=True)
+    location = card.select_one(".location").get_text(strip=True)
+    print(role, stipend, location, sep=" | ")
 ```
 
 The public files are /data/{opportunities,internships,jobs,companies,categories,skills}.json. Use /opportunities for page one and /opportunities/page/2 onward for subsequent pages. Follow a.opportunity-link for the static detail HTML. The same convention works on /jobs and /internships. Browser query parameters such as ?work_mode=remote are client-side only. Filter downloaded JSON locally for equivalent results. /saved depends on browser storage.
